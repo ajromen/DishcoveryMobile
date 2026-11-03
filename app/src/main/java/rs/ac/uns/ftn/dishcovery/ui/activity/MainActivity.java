@@ -1,4 +1,4 @@
-package rs.ac.uns.ftn.dishcovery;
+package rs.ac.uns.ftn.dishcovery.ui.activity;
 
 import android.os.Bundle;
 
@@ -7,6 +7,7 @@ import androidx.activity.EdgeToEdge;
 import com.google.android.material.snackbar.Snackbar;
 
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatDelegate;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
@@ -15,6 +16,7 @@ import androidx.navigation.ui.AppBarConfiguration;
 import androidx.navigation.ui.NavigationUI;
 import androidx.navigation.fragment.NavHostFragment;
 
+import rs.ac.uns.ftn.dishcovery.R;
 import rs.ac.uns.ftn.dishcovery.databinding.ActivityMainBinding;
 
 import android.view.Menu;
@@ -26,6 +28,10 @@ public class MainActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        AppCompatDelegate.setDefaultNightMode(
+                AppCompatDelegate.MODE_NIGHT_NO
+        );
+
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
 
