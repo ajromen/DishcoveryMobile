@@ -1,4 +1,4 @@
-package rs.ac.uns.ftn.dishcovery;
+package rs.ac.uns.ftn.dishcovery.ui.activity;
 
 import android.os.Bundle;
 
@@ -16,6 +16,7 @@ import androidx.navigation.ui.AppBarConfiguration;
 import androidx.navigation.ui.NavigationUI;
 import androidx.navigation.fragment.NavHostFragment;
 
+import rs.ac.uns.ftn.dishcovery.R;
 import rs.ac.uns.ftn.dishcovery.databinding.ActivityMainBinding;
 
 import android.view.Menu;

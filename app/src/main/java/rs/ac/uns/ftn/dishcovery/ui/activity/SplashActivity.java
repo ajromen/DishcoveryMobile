@@ -1,4 +1,4 @@
-package rs.ac.uns.ftn.dishcovery;
+package rs.ac.uns.ftn.dishcovery.ui.activity;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -7,6 +7,8 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.airbnb.lottie.LottieAnimationView;
 import androidx.core.splashscreen.SplashScreen;
+
+import rs.ac.uns.ftn.dishcovery.R;
 
 public class SplashActivity extends AppCompatActivity {
 
