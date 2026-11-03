@@ -2,4 +2,38 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand -->
+    <color name="primary">#16A34A</color>
+
+    <!-- Typography -->
+    <color name="title">#004E1D</color>
+    <color name="subtitle">#496052</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="text_disabled">#E6E6E6</color>
+
+    <!-- Backgrounds & Surfaces -->
+    <color name="background">#F6F8FB</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Card Gradients -->
+    <color name="card_gradient_start">#CDEFD9</color>
+    <color name="card_gradient_end">#E6F7EC</color>
+
+    <!-- Primary Tags -->
+    <color name="tag_primary_background">#E6F7EC</color>
+    <color name="tag_primary_foreground">#004E1D</color>
+
+    <!-- Warning Tags -->
+    <color name="tag_warning_background">#FEF3C7</color>
+    <color name="tag_warning_foreground">#B75912</color>
+
+    <!-- Info Tags -->
+    <color name="tag_info_background">#C7D8FE</color>
+    <color name="tag_info_foreground">#1246B7</color>
+
+    <!-- Danger -->
+    <color name="danger">#9C0202</color>
+    <color name="tag_danger_background">#FEC7C7</color>
+    <color name="tag_danger_foreground">#B71212</color>
 </resources>
