@@ -4,6 +4,7 @@
     <style name="Base.Theme.Dishcovery" parent="Theme.Material3.Light.NoActionBar">
         <item name="colorPrimary">@color/primary</item>
         <item name="android:colorAccent">@color/primary</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
 
         <!-- System bars -->
         <item name="android:statusBarColor">@color/background</item>
