@@ -10,6 +10,12 @@
         <item name="android:navigationBarColor">@color/background</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:windowLightNavigationBar">true</item>
+
+        <item name="materialButtonStyle">@style/Widget.Dishcovery.Button</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Dishcovery.Headline</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Dishcovery.Title</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Dishcovery.Body</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Dishcovery.Label</item>
     </style>
 
     <style name="Theme.Dishcovery.Splash" parent="Theme.SplashScreen">
