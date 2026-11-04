@@ -9,6 +9,34 @@
         android:name="rs.ac.uns.ftn.dishcovery.ui.fragment.onboarding.WelcomeFragment"
         android:label="Welcome">
 
+        <action
+            android:id="@+id/action_welcomeFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="rs.ac.uns.ftn.dishcovery.ui.fragment.auth.LoginFragment"
+        android:label="Login" >
+        <action
+            android:id="@+id/action_loginFragment_to_signupFragment"
+            app:destination="@id/signupFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_welcomeFragment"
+            app:destination="@id/welcomeFragment" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/signupFragment"
+        android:name="rs.ac.uns.ftn.dishcovery.ui.fragment.auth.SignupFragment"
+        android:label="Signup" >
+        <action
+            android:id="@+id/action_signupFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
     </fragment>
 
 
