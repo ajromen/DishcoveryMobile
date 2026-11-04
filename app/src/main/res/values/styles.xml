@@ -1,0 +1,80 @@
+<resources>
+
+    <style name="TextAppearance.Dishcovery.Headline" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/title</item>
+    </style>
+
+    <style name="TextAppearance.Dishcovery.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textColor">@color/title</item>
+    </style>
+
+    <style name="TextAppearance.Dishcovery.Subtitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:fontWeight">500</item>
+        <item name="android:textColor">@color/subtitle</item>
+    </style>
+
+    <style name="TextAppearance.Dishcovery.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textColor">@color/subtitle</item>
+    </style>
+
+    <style name="TextAppearance.Dishcovery.Label" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textColor">@color/title</item>
+    </style>
+
+    <style name="ShapeAppearance.Dishcovery.Button" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="Widget.Dishcovery.Button" parent="Widget.Material3.Button">
+        <item name="shapeAppearance">@style/ShapeAppearance.Dishcovery.Button</item>
+        <item name="android:textAppearance">@style/TextAppearance.Dishcovery.Label</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/surface</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <style name="Widget.Dishcovery.Button.Wide" parent="Widget.Dishcovery.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textFontWeight">600</item>
+    </style>
+
+    <style name="Widget.Dishcovery.Button.Icon" parent="Widget.Material3.Button.Icon">
+        <item name="iconSize">24dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="cornerRadius">24dp</item>
+    </style>
+
+    <style name="Widget.Dishcovery.TextInputLayout"
+        parent="Widget.Material3.TextInputLayout.OutlinedBox">
+
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+        <item name="boxStrokeColor">@color/primary</item>
+    </style>
+
+    <style name="Widget.Dishcovery.TextInputEditText"
+        parent="Widget.Material3.TextInputEditText.OutlinedBox">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>

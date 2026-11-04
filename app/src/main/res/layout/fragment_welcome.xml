@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_onboarding_gradient">
+
+    <!-- Full-screen background illustration -->
+    <ImageView
+        android:id="@+id/welcomeVegetables"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/welcome_vegetables"
+        android:scaleType="fitCenter"
+        android:contentDescription="@null" />
+
+    <!-- Foreground content -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Dishcovery logo -->
+        <ImageView
+            android:id="@+id/welcomeLogo"
+            android:layout_width="82dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="55dp"
+            android:contentDescription="@null"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_dishcovery_logo"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Bottom content -->
+        <LinearLayout
+            android:id="@+id/welcomeContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingBottom="24dp"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/bricolage_grotesque"
+                android:includeFontPadding="false"
+                android:lineSpacingExtra="2dp"
+                android:text="@string/discover_cook_remix_and_share"
+                android:textAppearance="@style/TextAppearance.Dishcovery.Headline"
+                android:textSize="36sp"
+                android:shadowColor="#77FFFFFF"
+                android:shadowRadius="13"
+                android:shadowDx="1"
+                android:shadowDy="1" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:text="@string/discover_new_recipes_and_create_your_own_twist"
+                android:textAppearance="@style/TextAppearance.Dishcovery.Subtitle"
+                android:textFontWeight="500"
+                android:textSize="20sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/getStartedButton"
+                style="@style/Widget.Dishcovery.Button.Wide"
+                android:layout_marginTop="16dp"
+                android:text="@string/get_started" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

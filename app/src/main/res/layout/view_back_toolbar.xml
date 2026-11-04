@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rs.ac.uns.ftn.dishcovery.ui.view.InsetsToolbar
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/backToolbar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    app:contentInsetStartWithNavigation="0dp"
+    app:navigationIcon="@drawable/ic_arrow_back"
+    app:navigationIconTint="@color/title"
+    app:title="" />

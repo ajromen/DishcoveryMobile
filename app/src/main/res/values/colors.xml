@@ -8,7 +8,7 @@
 
     <!-- Typography -->
     <color name="title">#004E1D</color>
-    <color name="subtitle">#496052</color>
+    <color name="subtitle">#6B7280</color><!-- 496052 -->
     <color name="text_muted">#6B7280</color>
     <color name="text_disabled">#E6E6E6</color>
 

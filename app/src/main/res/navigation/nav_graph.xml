@@ -1,28 +1,55 @@
 <?xml version="1.0" encoding="utf-8"?>
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/nav_graph"
-    app:startDestination="@id/FirstFragment">
+    app:startDestination="@id/welcomeFragment">
 
     <fragment
-        android:id="@+id/FirstFragment"
-        android:name="rs.ac.uns.ftn.dishcovery.ui.fragment.FirstFragment"
-        android:label="@string/first_fragment_label"
-        tools:layout="@layout/fragment_first">
+        android:id="@+id/welcomeFragment"
+        android:name="rs.ac.uns.ftn.dishcovery.ui.fragment.onboarding.WelcomeFragment"
+        android:label="Welcome">
 
         <action
-            android:id="@+id/action_FirstFragment_to_SecondFragment"
-            app:destination="@id/SecondFragment" />
+            android:id="@+id/action_welcomeFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim" />
     </fragment>
+
+
     <fragment
-        android:id="@+id/SecondFragment"
-        android:name="rs.ac.uns.ftn.dishcovery.ui.fragment.SecondFragment"
-        android:label="@string/second_fragment_label"
-        tools:layout="@layout/fragment_second">
-
+        android:id="@+id/loginFragment"
+        android:name="rs.ac.uns.ftn.dishcovery.ui.fragment.auth.LoginFragment"
+        android:label="Login" >
         <action
-            android:id="@+id/action_SecondFragment_to_FirstFragment"
-            app:destination="@id/FirstFragment" />
+            android:id="@+id/action_loginFragment_to_signupFragment"
+            app:destination="@id/signupFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_welcomeFragment"
+            app:destination="@id/welcomeFragment" />
     </fragment>
+
+
+    <fragment
+        android:id="@+id/signupFragment"
+        android:name="rs.ac.uns.ftn.dishcovery.ui.fragment.auth.SignupFragment"
+        android:label="Signup" >
+        <action
+            android:id="@+id/action_signupFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+        <action
+            android:id="@+id/action_signupFragment_to_regionFragment"
+            app:destination="@id/regionFragment" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/regionFragment"
+        android:name="rs.ac.uns.ftn.dishcovery.ui.fragment.auth.RegionSelectFragment"
+        android:label="Region" >
+    </fragment>
+
+
+
+
 </navigation>
