@@ -4,7 +4,7 @@
     <style name="Base.Theme.Dishcovery" parent="Theme.Material3.Light.NoActionBar">
         <item name="colorPrimary">@color/primary</item>
         <item name="android:colorAccent">@color/primary</item>
-        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <!--        <item name="android:fontFamily">@font/plus_jakarta_sans</item>-->
 
         <!-- System bars -->
         <item name="android:statusBarColor">@color/background</item>
@@ -16,6 +16,7 @@
         <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Dishcovery.Headline</item>
         <item name="textAppearanceTitleLarge">@style/TextAppearance.Dishcovery.Title</item>
         <item name="textAppearanceBodyMedium">@style/TextAppearance.Dishcovery.Body</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Dishcovery.Subtitle</item>
         <item name="textAppearanceLabelMedium">@style/TextAppearance.Dishcovery.Label</item>
     </style>
 

@@ -11,7 +11,7 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:src="@drawable/welcome_vegetables"
-        android:scaleType="centerCrop"
+        android:scaleType="fitCenter"
         android:contentDescription="@null" />
 
     <!-- Foreground content -->
@@ -24,12 +24,13 @@
             android:id="@+id/welcomeLogo"
             android:layout_width="82dp"
             android:layout_height="100dp"
-            android:layout_marginTop="40dp"
-            android:scaleType="fitCenter"
+            android:layout_marginTop="55dp"
             android:contentDescription="@null"
-            app:layout_constraintTop_toTopOf="parent"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_dishcovery_logo"
+            app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintEnd_toEndOf="parent" />
+            app:layout_constraintTop_toTopOf="parent" />
 
         <!-- Bottom content -->
         <LinearLayout
@@ -44,27 +45,30 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:fontFamily="@font/bricolage_grotesque"
+                android:includeFontPadding="false"
+                android:lineSpacingExtra="2dp"
                 android:text="@string/discover_cook_remix_and_share"
                 android:textAppearance="@style/TextAppearance.Dishcovery.Headline"
-                android:fontFamily="@font/bricolage_grotesque"
-                android:textFontWeight="400"
                 android:textSize="36sp"
-                android:lineSpacingExtra="2dp" />
+                android:shadowColor="#77FFFFFF"
+                android:shadowRadius="13"
+                android:shadowDx="1"
+                android:shadowDy="1" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
+                android:includeFontPadding="false"
                 android:text="@string/discover_new_recipes_and_create_your_own_twist"
-                android:textAppearance="@style/TextAppearance.Dishcovery.Body"
-
+                android:textAppearance="@style/TextAppearance.Dishcovery.Subtitle"
+                android:textFontWeight="500"
                 android:textSize="20sp" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/getStartedButton"
-                android:layout_width="match_parent"
-                android:layout_height="52dp"
-                android:layout_marginTop="20dp"
+                style="@style/Widget.Dishcovery.Button.Wide"
+                android:layout_marginTop="16dp"
                 android:text="@string/get_started" />
 
         </LinearLayout>
