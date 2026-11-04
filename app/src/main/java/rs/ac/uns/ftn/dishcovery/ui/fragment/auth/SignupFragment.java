@@ -32,5 +32,9 @@ public class SignupFragment extends Fragment {
         view.findViewById(R.id.loginButton).setOnClickListener(v ->
                 NavHostFragment.findNavController(this)
                         .navigate(R.id.action_signupFragment_to_loginFragment));
+
+        view.findViewById(R.id.signupButton).setOnClickListener(v ->
+                NavHostFragment.findNavController(this)
+                        .navigate(R.id.action_signupFragment_to_regionFragment));
     }
 }

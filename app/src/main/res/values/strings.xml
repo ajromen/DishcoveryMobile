@@ -64,4 +64,14 @@
     <string name="already_have">Already have an account?</string>
     <string name="already_have_account">Already have an account?</string>
     <string name="use_at_least_8_characters">Use at least 8 characters.</string>
+    <string name="choose_your_region">Choose your region</string>
+    <string name="help_us_find_recipes">Help us find best recipes for you</string>
+    <string name="country">Country</string>
+    <string name="country_hint">Enter your country\n</string>
+    <string name="region_hint">Enter your region</string>
+    <string name="region">Region</string>
+    <string name="City">City</string>
+    <string name="city">City</string>
+    <string name="city_hint">Entery your city</string>
+    <string name="continue_further">Continue</string>
 </resources>

@@ -37,7 +37,18 @@
         <action
             android:id="@+id/action_signupFragment_to_loginFragment"
             app:destination="@id/loginFragment" />
+        <action
+            android:id="@+id/action_signupFragment_to_regionFragment"
+            app:destination="@id/regionFragment" />
     </fragment>
+
+
+    <fragment
+        android:id="@+id/regionFragment"
+        android:name="rs.ac.uns.ftn.dishcovery.ui.fragment.auth.RegionSelectFragment"
+        android:label="Region" >
+    </fragment>
+
 
 
 
