@@ -41,6 +41,7 @@ dependencies {
     implementation(libs.appcompat)
     implementation(libs.constraintlayout)
     implementation(libs.core.splashscreen)
+    implementation(libs.firebase.auth)
     implementation(libs.lottie)
     implementation(libs.material)
     implementation(libs.navigation.fragment)
