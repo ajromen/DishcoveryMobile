@@ -36,4 +36,6 @@
     <color name="danger">#9C0202</color>
     <color name="tag_danger_background">#FEC7C7</color>
     <color name="tag_danger_foreground">#B71212</color>
+    <color name="search_line">#D9E5DF</color>
+    <color name="search_action">#08783E</color>
 </resources>

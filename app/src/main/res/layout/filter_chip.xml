@@ -1,0 +1,11 @@
+<com.google.android.material.chip.Chip xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Widget.Material3.Chip.Filter"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:textColor="@color/title"
+    android:fontFamily="@font/plus_jakarta_sans_semi_bold"
+    app:chipBackgroundColor="@color/filter_fill"
+    app:chipStrokeColor="@color/filter_line"
+    app:checkedIconTint="@color/search_action"
+    app:chipStrokeWidth="1dp" />
