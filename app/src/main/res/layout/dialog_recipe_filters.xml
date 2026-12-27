@@ -1,0 +1,43 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_onboarding_gradient">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="@color/title"
+        app:title="@string/filters"
+        app:titleTextAppearance="@style/TextAppearance.Dishcovery.Headline">
+        <Button
+            android:id="@+id/reset"
+            style="@style/SearchAction"
+            android:layout_gravity="end"
+            android:text="@string/filter_reset" />
+    </com.google.android.material.appbar.MaterialToolbar>
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout
+            android:id="@+id/sections"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:orientation="vertical" />
+    </ScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/showResults"
+        style="@style/Widget.Dishcovery.Button.Wide"
+        android:layout_margin="16dp"
+        android:minHeight="54dp"
+        app:cornerRadius="14dp"
+        app:backgroundTint="@color/search_action" />
+</LinearLayout>

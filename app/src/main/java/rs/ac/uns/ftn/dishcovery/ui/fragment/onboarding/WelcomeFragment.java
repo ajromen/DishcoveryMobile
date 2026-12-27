@@ -41,6 +41,10 @@ public class WelcomeFragment extends Fragment {
                 .setInterpolator(new DecelerateInterpolator())
                 .start();
 
+        view.findViewById(R.id.searchRecipesButton).setOnClickListener(v ->
+                NavHostFragment.findNavController(this)
+                        .navigate(R.id.action_welcomeFragment_to_recipeSearchFragment));
+
         view.findViewById(R.id.getStartedButton).setOnClickListener(v ->
                 NavHostFragment.findNavController(this)
                         .navigate(R.id.action_welcomeFragment_to_loginFragment)

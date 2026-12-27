@@ -71,6 +71,14 @@
                 android:layout_marginTop="16dp"
                 android:text="@string/get_started" />
 
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/searchRecipesButton"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/search_recipes"
+                android:textColor="@color/title" />
         </LinearLayout>
 
     </androidx.constraintlayout.widget.ConstraintLayout>
