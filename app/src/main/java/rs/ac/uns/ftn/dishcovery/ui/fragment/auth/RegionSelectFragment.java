@@ -6,12 +6,15 @@ import android.view.View;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
+import androidx.lifecycle.ViewModelProvider;
+import androidx.navigation.NavController;
 import androidx.navigation.fragment.NavHostFragment;
 
 import com.google.android.material.appbar.MaterialToolbar;
 import com.google.android.material.progressindicator.LinearProgressIndicator;
 
 import rs.ac.uns.ftn.dishcovery.R;
+import rs.ac.uns.ftn.dishcovery.ui.viewmodel.SignupDraftViewModel;
 
 public class RegionSelectFragment extends Fragment {
     public RegionSelectFragment() {
@@ -24,12 +27,18 @@ public class RegionSelectFragment extends Fragment {
 
 
         MaterialToolbar toolbar = view.findViewById(R.id.backToolbar);
+        NavController navController = NavHostFragment.findNavController(this);
 
         toolbar.setNavigationOnClickListener(v ->
-                NavHostFragment.findNavController(this).navigateUp()
+                navController.navigateUp()
         );
 
         LinearProgressIndicator stepTwo = view.findViewById(R.id.stepTwo);
         stepTwo.setProgressCompat(100, true);
+
+
+        SignupDraftViewModel draft = new ViewModelProvider(
+                navController.getBackStackEntry(R.id.signupFragment))
+                .get(SignupDraftViewModel.class);
     }
 }

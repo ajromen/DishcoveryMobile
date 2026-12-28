@@ -15,12 +15,14 @@ import com.google.android.material.button.MaterialButton;
 import com.google.android.material.textfield.TextInputEditText;
 
 import rs.ac.uns.ftn.dishcovery.R;
+import rs.ac.uns.ftn.dishcovery.data.remote.auth.GoogleSignInHelper;
 import rs.ac.uns.ftn.dishcovery.ui.viewmodel.AuthState;
 import rs.ac.uns.ftn.dishcovery.ui.viewmodel.AuthViewModel;
 
 public class LoginFragment extends Fragment {
 
     private AuthViewModel viewModel;
+    private GoogleSignInHelper googleSignInHelper;
 
     public LoginFragment() {
         super(R.layout.fragment_login);
@@ -31,11 +33,13 @@ public class LoginFragment extends Fragment {
         super.onViewCreated(view, savedInstanceState);
 
         viewModel = new ViewModelProvider(this).get(AuthViewModel.class);
+        googleSignInHelper = new GoogleSignInHelper(requireContext());
 
         MaterialToolbar toolbar = view.findViewById(R.id.backToolbar);
         TextInputEditText emailInput = view.findViewById(R.id.emailInput);
         TextInputEditText passwordInput = view.findViewById(R.id.passwordInput);
         MaterialButton loginButton = view.findViewById(R.id.loginButton);
+        MaterialButton googleButton = view.findViewById(R.id.googleButton);
 
         toolbar.setNavigationOnClickListener(v ->
                 NavHostFragment.findNavController(this)
@@ -49,8 +53,27 @@ public class LoginFragment extends Fragment {
                 emailInput.getText().toString().trim(),
                 passwordInput.getText().toString()));
 
+        googleButton.setOnClickListener(v ->
+                googleSignInHelper.signIn(requireActivity(), new GoogleSignInHelper.Callback() {
+                    @Override
+                    public void onIdToken(String idToken) {
+                        viewModel.loginWithGoogle(idToken);
+                    }
+
+                    @Override
+                    public void onCancelled() {
+                    }
+
+                    @Override
+                    public void onError(String message) {
+                        Toast.makeText(requireContext(), message, Toast.LENGTH_LONG).show();
+                    }
+                }));
+
         viewModel.getState().observe(getViewLifecycleOwner(), state -> {
-            loginButton.setEnabled(state.status != AuthState.Status.LOADING);
+            boolean loading = state.status == AuthState.Status.LOADING;
+            loginButton.setEnabled(!loading);
+            googleButton.setEnabled(!loading);
 
             switch (state.status) {
                 case SUCCESS:
