@@ -12,7 +12,20 @@
           "package_name": "rs.ac.uns.ftn.dishcovery"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "653974228110-fhp7gf1rbrgi6kjf4i5d9nmj5fikg2h7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "rs.ac.uns.ftn.dishcovery",
+            "certificate_hash": "257a55e6e6f88fc70380fc77e7df825dd7ffeaa7"
+          }
+        },
+        {
+          "client_id": "653974228110-6opg1e9fn7msk105vbdfp39l461jesg9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyDnPRCU89owsSFRKc6qxuG1rAKtugY6i3E"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "653974228110-6opg1e9fn7msk105vbdfp39l461jesg9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
