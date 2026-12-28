@@ -10,6 +10,10 @@
         android:label="Welcome">
 
         <action
+            android:id="@+id/action_welcomeFragment_to_recipeSearchFragment"
+            app:destination="@id/recipeSearchFragment" />
+
+        <action
             android:id="@+id/action_welcomeFragment_to_loginFragment"
             app:destination="@id/loginFragment"
             app:enterAnim="@anim/nav_default_enter_anim"
@@ -52,4 +56,8 @@
 
 
 
+    <fragment
+        android:id="@+id/recipeSearchFragment"
+        android:name="rs.ac.uns.ftn.dishcovery.ui.fragment.search.RecipeSearchFragment"
+        android:label="@string/search_recipes" />
 </navigation>
