@@ -1,6 +1,10 @@
 package rs.ac.uns.ftn.dishcovery.data;
 
+import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
+import java.util.TreeSet;
+
 import rs.ac.uns.ftn.dishcovery.data.model.RecipeSummary;
 
 public final class SampleRecipes {
@@ -28,4 +32,14 @@ public final class SampleRecipes {
                 PLANT_BASED, List.of("Baking"), List.of(),
                 List.of("Tomato", "Onion", "Potato"), 120, 4, 4.4)
     );
+
+    public static List<String>getAllIngredients(){
+        Set<String> ingredients=new TreeSet<>();
+
+        for (RecipeSummary recipe:ALL){
+            ingredients.addAll(recipe.ingredients);
+        }
+
+        return new ArrayList<>(ingredients);
+    }
 }

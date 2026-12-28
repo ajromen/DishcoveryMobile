@@ -112,4 +112,19 @@
     <style name="SearchFilterTheme" parent="Base.Theme.Dishcovery">
         <item name="android:windowIsFloating">false</item>
     </style>
+    <style name="IngredientMode" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/ingredient_mode_fill</item>
+        <item name="android:textColor">@color/ingredient_mode_text</item>
+        <item name="strokeColor">@color/search_action</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans_semi_bold</item>
+    </style>
+
+    <style name="IngredientStep" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
 </resources>

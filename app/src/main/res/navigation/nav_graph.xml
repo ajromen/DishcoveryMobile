@@ -59,5 +59,16 @@
     <fragment
         android:id="@+id/recipeSearchFragment"
         android:name="rs.ac.uns.ftn.dishcovery.ui.fragment.search.RecipeSearchFragment"
-        android:label="@string/search_recipes" />
+        android:label="@string/search_recipes">
+
+        <action
+            android:id="@+id/action_recipeSearchFragment_to_ingredientSearchFragment"
+            app:destination="@id/ingredientSearchFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/ingredientSearchFragment"
+        android:name="rs.ac.uns.ftn.dishcovery.ui.fragment.search.IngredientSearchFragment"
+        android:label="@string/ingredient_search_title" />
 </navigation>
