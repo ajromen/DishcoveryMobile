@@ -42,6 +42,10 @@ public class RecipeSearchFragment extends Fragment {
 
         RecipeSearchViewModel model = new ViewModelProvider(this).get(RecipeSearchViewModel.class);
         binding.reset.setOnClickListener(v -> model.apply(new RecipeFilters()));
+        binding.ingredientSearchButton.setOnClickListener(v -> {
+            NavHostFragment.findNavController(this)
+                    .navigate(R.id.action_recipeSearchFragment_to_ingredientSearchFragment);
+        });
         binding.filters.setOnClickListener(v -> {
             binding.getRoot().requestFocus();
             view.getWindowInsetsController()
@@ -56,15 +60,7 @@ public class RecipeSearchFragment extends Fragment {
                         ? ItemRecipeSummaryBinding.inflate(LayoutInflater.from(getContext()), parent, false)
                         : ItemRecipeSummaryBinding.bind(recycled);
                 RecipeSummary recipe = getItem(position);
-                row.title.setText(recipe.title);
-                row.author.setText(getString(R.string.recipe_author, recipe.author));
-                row.meal.setText(String.join("  ·  ", recipe.meal, recipe.dish));
-                row.rating.setText(getString(R.string.rating_value, recipe.rating));
-                row.categories.setText(String.join(" · ",
-                        String.join(", ", recipe.diets), String.join(", ", recipe.methods)));
-                row.stats.setText(getString(R.string.duration_servings, recipe.minutes, recipe.servings));
-                row.allergens.setText(getString(R.string.recipe_allergens, recipe.allergens.isEmpty()
-                        ? getString(R.string.filter_none) : String.join(", ", recipe.allergens)));
+                bindRecipe(row, recipe);
                 return row.getRoot();
             }
         };
@@ -121,6 +117,19 @@ public class RecipeSearchFragment extends Fragment {
         chip.setCloseIconVisible(true);
         chip.setOnCloseIconClickListener(v -> remove.run());
         binding.active.addView(chip);
+    }
+
+    static void bindRecipe(ItemRecipeSummaryBinding row, RecipeSummary recipe) {
+        Context context = row.getRoot().getContext();
+        row.title.setText(recipe.title);
+        row.author.setText(context.getString(R.string.recipe_author, recipe.author));
+        row.meal.setText(String.join("  ·  ", recipe.meal, recipe.dish));
+        row.rating.setText(context.getString(R.string.rating_value, recipe.rating));
+        row.categories.setText(String.join(" · ",
+                String.join(", ", recipe.diets), String.join(", ", recipe.methods)));
+        row.stats.setText(context.getString(R.string.duration_servings, recipe.minutes, recipe.servings));
+        row.allergens.setText(context.getString(R.string.recipe_allergens, recipe.allergens.isEmpty()
+                ? context.getString(R.string.filter_none) : String.join(", ", recipe.allergens)));
     }
 
     static String resultCount(Context context, int count) {
