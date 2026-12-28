@@ -32,6 +32,19 @@ public class AuthViewModel extends ViewModel {
         });
     }
 
+    public void loginWithGoogle(String idToken) {
+        state.setValue(AuthState.loading());
+        authService.signInWithGoogle(idToken, task -> {
+            if (task.isSuccessful()) {
+                state.setValue(AuthState.success());
+            } else {
+                state.setValue(AuthState.error(task.getException() != null
+                        ? task.getException().getMessage()
+                        : "Google sign-in failed"));
+            }
+        });
+    }
+
     public void signUp(String email, String password) {
         state.setValue(AuthState.loading());
         authService.signUp(email, password, task -> {

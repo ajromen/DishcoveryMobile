@@ -1,9 +1,11 @@
 package rs.ac.uns.ftn.dishcovery.data.remote.auth;
 
 import com.google.android.gms.tasks.OnCompleteListener;
+import com.google.firebase.auth.AuthCredential;
 import com.google.firebase.auth.AuthResult;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
+import com.google.firebase.auth.GoogleAuthProvider;
 
 public class FirebaseAuthService {
 
@@ -19,6 +21,11 @@ public class FirebaseAuthService {
 
     public void signUp(String email, String password, OnCompleteListener<AuthResult> listener) {
         auth.createUserWithEmailAndPassword(email, password).addOnCompleteListener(listener);
+    }
+
+    public void signInWithGoogle(String idToken, OnCompleteListener<AuthResult> listener) {
+        AuthCredential credential = GoogleAuthProvider.getCredential(idToken, null);
+        auth.signInWithCredential(credential).addOnCompleteListener(listener);
     }
 
     public void signOut() {
